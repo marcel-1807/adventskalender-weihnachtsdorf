@@ -1,28 +1,76 @@
-// Passe hier die 24 Überraschungen an. Zeilenumbrüche mit \n sind möglich.
-// Beispiele: eine liebe Nachricht, ein Foto-Link, ein gemeinsamer Ausflug oder ein Gutschein.
+
+// Unsere Geschichte – 24 kleine Liebesbotschaften
 const surprises = [
-  { title: "Ein kleiner Herzensgruß", message: "Ich wollte dir einfach sagen, wie froh ich bin, dich an meiner Seite zu haben. Du machst selbst ganz normale Tage besonders. ♡" },
-  { title: "Unser nächstes Date", message: "Heute darfst du dir unser nächstes gemeinsames Date wünschen. Ich kümmere mich um die Umsetzung!" },
-  { title: "Eine Erinnerung", message: "Denk an einen unserer schönsten gemeinsamen Momente. Ich hoffe, wir sammeln noch unendlich viele davon." },
-  { title: "Gutschein: Kuschelzeit", message: "Ein Abend nur für uns: gemütlich machen, kuscheln und alles andere kurz vergessen." },
-  { title: "Du bist wundervoll", message: "Ich liebe dein Lachen, deine Art und die vielen kleinen Dinge, die dich zu dir machen." },
-  { title: "Musik für dich", message: "Heute schicke ich dir einen Song, der mich an dich erinnert. (Hier später deinen Link einfügen.)" },
-  { title: "Ein Kompliment", message: "Du bist nicht nur wunderschön, sondern auch ein Mensch mit einem ganz besonderen Herzen." },
-  { title: "Gutschein: Frühstück", message: "Das nächste Frühstück geht auf mich – natürlich mit allem, was du gerne magst." },
-  { title: "Mini-Challenge", message: "Schick mir heute ein Bild von deinem schönsten kleinen Glücksmoment des Tages. ♡" },
-  { title: "Ein Wunsch frei", message: "Heute hast du einen Wunsch frei. Er sollte nur gemeinsam erfüllbar sein!" },
-  { title: "Unsere Zukunft", message: "Ich freue mich auf all die Orte, Erlebnisse und kleinen Alltagsmomente, die noch vor uns liegen." },
-  { title: "Gutschein: Massage", message: "Eine entspannte Massage von mir. Einlösbar, wann immer du möchtest." },
-  { title: "Lieblingsmensch", message: "Danke, dass du genauso bist, wie du bist. Ich bin unglaublich gerne mit dir zusammen." },
-  { title: "Ein gemeinsamer Ausflug", message: "Wir suchen uns ein schönes Winterziel aus und machen einen kleinen Ausflug – mit heißem Getränk inklusive." },
-  { title: "Foto-Moment", message: "Heute machen wir ein neues gemeinsames Foto. Eines, das uns später an diesen Dezember erinnert." },
-  { title: "Gutschein: Filmabend", message: "Du suchst den Film aus, ich organisiere Snacks und eine kuschelige Decke." },
-  { title: "Drei Dinge", message: "Drei Dinge, die ich an dir liebe: dein großes Herz, deinen Humor und wie du mich immer wieder zum Lächeln bringst." },
-  { title: "Kleine Überraschung", message: "Heute wartet eine kleine echte Überraschung auf dich. Schau mal in deiner Nähe nach. ♡" },
-  { title: "Zeit für uns", message: "Heute nehmen wir uns bewusst Zeit füreinander – ohne Stress und ohne Ablenkung." },
-  { title: "Ein Lieblingsessen", message: "Ich lade dich auf dein Lieblingsessen ein. Du darfst aussuchen!" },
-  { title: "Ein Brief", message: "Ich möchte dir bald einen kleinen handgeschriebenen Brief geben. Manche Dinge sagt man am schönsten auf Papier." },
-  { title: "Winterspaziergang", message: "Wir machen einen Spaziergang durch die Winterluft und wärmen uns danach gemeinsam auf." },
-  { title: "Fast Weihnachten", message: "Ich hoffe, du spürst heute, wie sehr du geliebt wirst. Ich bin dankbar für dich." },
-  { title: "Frohe Weihnachten, mein Schatz", message: "Das schönste Geschenk ist für mich nicht etwas, das unter dem Baum liegt, sondern die Zeit mit dir. Ich wünsche dir wunderschöne Weihnachten. Ich liebe dich! ♡" }
+  {
+    message: "Wenn ich daran denke, wie alles angefangen hat, muss ich direkt lächeln. Beim Tälesfest sind wir uns zum ersten Mal begegnet. Damals hätte ich wirklich niemals gedacht, dass ausgerechnet du einmal der Mensch werden würdest, den ich so sehr liebe. Heute bin ich einfach unfassbar dankbar, dass sich unsere Wege damals gekreuzt haben. ♡"
+  },
+  {
+    message: "Danach haben wir uns immer mal wieder gesehen. Beim Relegationsspiel, beim Elfmeterturnier und zwischendurch. Und ganz ehrlich: Du hast mir schon damals unglaublich gut gefallen. Irgendetwas an dir hat mich einfach fasziniert. Wenn ich heute zurückblicke, finde ich es richtig schön, dass ich dich schon damals so toll fand, ohne zu wissen, was einmal aus uns werden würde."
+  },
+  {
+    message: "Und dann kam dieser eine Moment beim B2-Run an der Antenne-1-Fotobox. Wahrscheinlich einer der schönsten Zufälle meines Lebens. Wer hätte gedacht, dass ausgerechnet dieser Moment so viel verändern würde? Ich jedenfalls nicht. Heute weiß ich, dass ich mir keinen schöneren Zufall hätte wünschen können. Denn dadurch habe ich dich gefunden – und ich liebe dich dafür umso mehr."
+  },
+  {
+    message: "Danach haben wir angefangen, miteinander zu schreiben. Und irgendwie hat sich das von Anfang an richtig angefühlt. Ich habe mich immer auf deine Nachrichten gefreut und gemerkt, dass ich dich unbedingt besser kennenlernen möchte. Heute bist du der Mensch, mit dem ich am liebsten alles teile. Ich liebe es, mit dir zu schreiben, zu reden und einfach an deinem Leben teilzuhaben."
+  },
+  {
+    message: "Unser erstes richtiges Treffen am Schönbuchturm war wunderschön. Ich weiß noch, wie sehr ich mich gefreut habe, dich endlich wiederzusehen und Zeit mit dir zu verbringen. Es hat sich einfach richtig angefühlt. Wenn ich heute daran denke, bin ich so glücklich, dass aus diesem ersten Treffen so viel geworden ist. Ich hätte damals schon nicht gedacht, dass ich einmal so verliebt in dich sein würde."
+  },
+  {
+    message: "Und natürlich durfte die Fortsetzung bei mir im Weinberg nicht fehlen. Unser erster Kuss! Ein Moment, an den ich unglaublich gerne zurückdenke. Ich glaube, spätestens da wurde mir klar, wie besonders du für mich bist. Ich liebe es, diese Erinnerungen mit dir zu haben, und würde diesen Moment am liebsten immer wieder erleben. ♡"
+  },
+  {
+    message: "Danach gab es unseren Kaffee in Nagold. Eigentlich eine ganz normale Unternehmung, aber genau das ist etwas, was ich an uns so liebe. Es muss gar nichts Besonderes passieren. Es reicht mir vollkommen, wenn ich Zeit mit dir verbringen darf. Denn egal, was wir machen: Mit dir ist es einfach schöner."
+  },
+  {
+    message: "Dann kam die Idee mit unserem gemeinsamen Tagesausflug und schließlich unser wunderschöner Trip an den Titisee. Ich denke unglaublich gerne daran zurück. Solche Tage zeigen mir immer wieder, wie gerne ich mit dir unterwegs bin und wie sehr ich es liebe, gemeinsam neue Erinnerungen zu sammeln. Ich freue mich auf noch unzählige solcher Ausflüge mit dir."
+  },
+  {
+    message: "Nach meinem Fußballspiel haben wir fast zwei komplette Tage miteinander verbracht. Dazu der wunderschöne Besuch bei Leonie und dass du meine Eltern kennengelernt hast. Für mich war das etwas ganz Besonderes. Ich habe mich so gefreut, dich immer mehr in mein Leben einzubeziehen. Heute kann ich mir gar nicht mehr vorstellen, diese ganzen schönen Momente ohne dich zu erleben. Du gehörst einfach zu mir."
+  },
+  {
+    message: "Vor meinem Urlaub hatten wir noch ein Gespräch, das mir unglaublich gutgetan hat. Es hat mir so viel Sicherheit gegeben und mich wirklich beruhigt. Ich finde es wunderschön, dass wir miteinander über unsere Gefühle sprechen können und uns gegenseitig zeigen, was in uns vorgeht. Genau das möchte ich mit dir immer beibehalten. Ich liebe es, dass wir nicht nur schöne Momente teilen, sondern auch ehrlich miteinander sein können."
+  },
+  {
+    message: "Und dann haben wir im Urlaub gemeinsam über einen Einbruch gelacht. Was für eine Geschichte! Aber viel wichtiger war für mich eine andere Erkenntnis: Schon damals warst du so sehr in meinem Leben verankert, dass ich dich selbst im Urlaub ständig bei mir hatte – zumindest in meinen Gedanken. Da habe ich wahrscheinlich schon gemerkt, wie unglaublich wichtig du mir geworden bist. Heute fehlst du mir sogar, wenn wir nur kurze Zeit voneinander getrennt sind. Ich liebe dich einfach so sehr."
+  },
+  {
+    message: "Nach weiteren schönen Treffen durfte ich dich dann auch zum ersten Mal bei dir zu Hause besuchen. Das gemeinsame Essen mit deinen Eltern war für mich richtig schön. Ich habe mich gefreut, deine Familie besser kennenzulernen und noch mehr von deiner Welt zu sehen. Es bedeutet mir unglaublich viel, dass ich mittlerweile ein Teil davon sein darf. Denn ich möchte nicht nur dich, sondern auch alles kennenlernen, was zu deinem Leben gehört."
+  },
+  {
+    message: "Und dann kam der 27.09. Eine Woche später hast du mir die schönste Frage gestellt, die ich mir überhaupt hätte vorstellen können: Was du als meine Freundin an der Hochzeit anziehen sollst. Ich glaube, du kannst dir gar nicht vorstellen, wie glücklich mich dieser Moment gemacht hat. Ich war einfach überglücklich, dich meine Freundin nennen zu dürfen. Und wenn ich heute daran denke, muss ich immer noch lächeln. Ich liebe dich, mein Schatz. ♡"
+  },
+  {
+    message: "Nach dieser wunderschönen Frage kam die Hochzeit. Und obwohl die Hochzeit selbst schon etwas ganz Besonderes war, war für mich das Schönste, gemeinsam mit dir als Paar aufzutreten. Dich an meiner Seite zu haben, deine Unterstützung und Rückendeckung zu spüren und zu wissen, dass wir zusammengehören, war einfach traumhaft. Ich habe mich unglaublich wohl und glücklich mit dir gefühlt. Genau so möchte ich noch ganz viele besondere Momente erleben: gemeinsam mit dir."
+  },
+  {
+    message: "Danach folgten so viele weitere schöne Erlebnisse. Dein Fußballspiel, der Geburtstag deines Bruders und das weitere Kennenlernen deiner Familie. Ich liebe es, dich in deinem Umfeld zu erleben und die Menschen kennenzulernen, die dir wichtig sind. Es macht mich glücklich, immer mehr Teil deines Lebens zu werden. Und ich hoffe, dass wir noch ganz viele solcher gemeinsamen Erinnerungen sammeln."
+  },
+  {
+    message: "Auch Halloween und die Kürbisausstellung dürfen natürlich nicht fehlen. Ich finde es so schön, dass wir gemeinsam immer wieder etwas unternehmen und auch aus ganz normalen Tagen etwas Besonderes machen können. Ehrlicherweise ist mir dabei ziemlich egal, was wir machen. Hauptsache, ich darf diese Zeit mit dir verbringen. Denn ich liebe einfach alles daran, dich an meiner Seite zu haben."
+  },
+  {
+    message: "Und dann kam dieser schwere Tag, an dem du nach Köln gefahren bist. Ich glaube, keiner von uns beiden fand diesen Abschied wirklich leicht. Dich nicht mehr einfach so sehen zu können und dich nicht mehr im Alltag um mich zu haben, war und ist eine große Umstellung. Gleichzeitig bin ich unglaublich stolz auf dich und darauf, dass du diesen Weg gehst. Ich möchte dich bei allem unterstützen, was du dir vornimmst. Auch wenn ich dich natürlich am liebsten ganz oft bei mir hätte. Ich liebe dich und stehe immer hinter dir."
+  },
+  {
+    message: "Schon eine Woche später durfte ich dir beim Umzug helfen. Rückblickend war diese Woche für uns beide bestimmt ziemlich intensiv. Aber ich finde, wir haben uns dadurch noch einmal ganz anders kennengelernt. Wir haben besser verstanden, was der andere braucht, wie wir Dinge wahrnehmen und wie unterschiedlich wir manchmal fühlen. Und sogar eine gemeinsame Krankheit haben wir zusammen durchgestanden. Ich finde es schön, dass wir auch solche Situationen gemeinsam meistern. Für mich zeigt das, wie wertvoll wir füreinander sind. ♡"
+  },
+  {
+    message: "Nach dieser ganzen aufregenden Zeit durfte ich endlich wieder etwas erleben, worauf ich mich so sehr gefreut hatte: deinen Geburtstag gemeinsam mit dir feiern. Ich weiß noch, wie sehr wir uns beide auf dieses Wochenende gefreut haben. Für mich gibt es kaum etwas Schöneres, als dich glücklich zu sehen. Und ich wollte dir einfach zeigen, wie unglaublich besonders du für mich bist."
+  },
+  {
+    message: "Dieses Geburtstagswochenende war einfach perfekt. Deine strahlenden Augen, sowohl bei den Geschenken als auch bei unseren gemeinsamen Aktivitäten, haben mich wirklich zum glücklichsten Menschen gemacht. Ich habe dich die ganze Zeit angeschaut und mich einfach gefreut, dich so glücklich zu sehen. Genau solche Momente sind es, die mir zeigen, dass ich mit dir die richtige Person an meiner Seite habe. Ich liebe dich so unfassbar und würde dieses Wochenende jederzeit wiederholen."
+  },
+  {
+    message: "Und jetzt sitze ich hier und darf diesen Adventskalender für dich gestalten. Du kannst dir gar nicht vorstellen, wie viel Freude mir das macht. Bei jedem Türchen denke ich an unsere gemeinsame Zeit und daran, wie viel Glück ich eigentlich mit dir habe. Ich möchte dir damit jeden Tag eine kleine Freude machen und dir zeigen, wie besonders du für mich bist. Auch wenn ich dir das hoffentlich oft genug sage: Ich liebe dich wirklich von ganzem Herzen."
+  },
+  {
+    message: "Dich nicht jeden Tag um mich herum zu haben, ist wirklich nicht leicht. Ich vermisse die kleinen Dinge, die gemeinsame Zeit und einfach deine Nähe. Aber gleichzeitig merke ich jeden Tag, wie sehr du für mich da bist. Durch deine Nachrichten, deine Worte und deine Liebe fühle ich mich nie alleine. Du gibst mir so viel und ich bin unglaublich dankbar dafür. Ich bin wahnsinnig stolz auf den Weg, den du gerade in Köln gehst, auch wenn ich weiß, dass nicht jeder Tag einfach ist. Ich glaube an dich und möchte immer der Mensch sein, auf den du dich verlassen kannst."
+  },
+  {
+    message: "Wenn ich an unser gemeinsames Zusammenleben denke, wird mir wirklich warm ums Herz. Diese Zeit mit dir war einfach wunderschön. Die alltäglichen Dinge, das gemeinsame Aufstehen, Essen, Lachen und einfach zusammen sein. Ehrlicherweise möchte und kann ich mir mein Leben gar nicht mehr anders vorstellen. Ich freue mich unglaublich auf alles, was noch vor uns liegt, und auf den Tag, an dem wir wieder viel mehr von diesem Alltag miteinander teilen können. Denn genau das wünsche ich mir: ein Leben mit dir."
+  },
+  {
+    message: "Und jetzt zum letzten Türchen. ❤️\n\nWenn ich auf dieses Jahr zurückblicke, kann ich manchmal selbst kaum glauben, was alles passiert ist. Ich hätte niemals gedacht, dass ich in diesem Jahr einen so unglaublich wertvollen Menschen kennenlernen darf und dass ausgerechnet dieser Mensch meine Traumfrau fürs Leben wird.\n\nDu bist wirklich das Beste, was mir passieren konnte. Ich bin so unfassbar glücklich und stolz, dich an meiner Seite zu haben. Du machst mein Leben schöner, gibst mir so viel Liebe und schaffst es, dass ich mich selbst über die kleinsten Dinge freue. Ich liebe deine Art, dein Lachen, deine Augen und einfach alles, was dich ausmacht.\n\nAuch wenn gerade nicht jeder Tag so ist, wie wir ihn uns wünschen würden, weiß ich eines ganz sicher: Ich möchte dich an meiner Seite haben. Ich möchte mit dir lachen, reisen, neue Dinge erleben, Herausforderungen meistern und irgendwann auf all das zurückblicken, was wir gemeinsam geschaffen haben.\n\nDanke, dass es dich gibt. Danke, dass du mich so glücklich machst. Und danke, dass ich dich meine Freundin nennen darf.\n\nIch liebe dich so unfassbar, mein Schatz. Auf uns und auf alles, was noch kommt. Frohe Weihnachten. ♡"
+  }
 ];

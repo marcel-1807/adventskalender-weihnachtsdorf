@@ -22,7 +22,9 @@ for (let day = 1; day <= 24; day++) {
   if (unlocked) {
     button.addEventListener('click', () => {
       document.getElementById('modal-day').textContent = `Türchen ${day} · Dezember`;
-      document.getElementById('modal-title').textContent = item.title;
+      const modalTitle = document.getElementById('modal-title');
+      modalTitle.textContent = item.title || '';
+      modalTitle.hidden = !item.title;
       document.getElementById('modal-message').textContent = item.message;
       dialog.showModal();
     });
