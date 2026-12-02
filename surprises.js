@@ -11,7 +11,16 @@ const surprises = [
     message: "Als wir uns dann wieder gesehen haben beim Lauf in Stuttgart musste ich dir einfach schreiben :)\n\nDu bist mir wirklich wieder so im Kopf geblieben mit deiner unfassbaren Ausstrahlung und ich wollte dich einfach nur kennenlernen.\n\nDas sich das, was wir beide jetzt haben zusammen haben daraus entwickeln würde, hätte ich mir damals niemals erträumen können.\n\nUm so glücklicher bin ich jetzt, jeden Tag deine Unterstützung, deine Rückendeckung und deine riesige Liebe und liebevolle Art zu bekommen.\n\nIch will mich bei dir bedanken, für all das, was du mir jeden Tag gibst. Ich weiß das wirklich wertzuschätzen mein Schatz, ich liebe dich ❤️."
   },
   {
-    message: "Danach haben wir angefangen, miteinander zu schreiben. Und irgendwie hat sich das von Anfang an richtig angefühlt. Ich habe mich immer auf deine Nachrichten gefreut und gemerkt, dass ich dich unbedingt besser kennenlernen möchte. Heute bist du der Mensch, mit dem ich am liebsten alles teile. Ich liebe es, mit dir zu schreiben, zu reden und einfach an deinem Leben teilzuhaben."
+    message: "Und nach dem zufälligen Treffen in Stuttgart habe ich die mit ganz großem Abstand die beste Entscheidung getroffen, dich anzuschreiben :)
+Mit dir zuschreiben hat sich sehr schnell unfassbar gut angefühlt und es war direkt eine ungezwungenes tolles Gespräch.
+Deine offene Art hat mir von Anfang an sehr gefallen.
+Eigentlich jede Nachricht die ich von dir auf meinem Handy gesehen habe hat mich zum Grinsen gebracht und ich war mir direkt sicher das ich dich besser kennenlernen möchte :)
+
+Und jetzt zurückblickend bin ich mehr als nur froh, du bist einfach die aller beste Freundin ❤️.
+
+Ich liebe es jedes mal mit dir zu schreiben, zu telefonieren und natürlich zu reden wenn wir uns sehen :)
+
+Ich liebe dich Mein Schatz :) !!"
   },
   {
     message: "Unser erstes richtiges Treffen am Schönbuchturm war wunderschön. Ich weiß noch, wie sehr ich mich gefreut habe, dich endlich wiederzusehen und Zeit mit dir zu verbringen. Es hat sich einfach richtig angefühlt. Wenn ich heute daran denke, bin ich so glücklich, dass aus diesem ersten Treffen so viel geworden ist. Ich hätte damals schon nicht gedacht, dass ich einmal so verliebt in dich sein würde."
