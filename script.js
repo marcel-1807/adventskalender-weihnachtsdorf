@@ -39,7 +39,8 @@ dialog.addEventListener('click', event => {
 
 // Dezenter Schneefall im Hintergrund
 const snow = document.getElementById('snow');
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reducedMotion) {
   const flakeCount = window.matchMedia('(max-width: 760px)').matches ? 22 : 45;
   for (let i = 0; i < flakeCount; i++) {
     const flake = document.createElement('span');
@@ -52,4 +53,11 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     flake.style.setProperty('--drift', `${-50 + Math.random() * 100}px`);
     snow.appendChild(flake);
   }
+
+  const sleighFlight = document.getElementById('sleigh-flight');
+  const sleighTeam = sleighFlight.querySelector('.sleigh-team');
+  sleighFlight.classList.add('is-flying');
+  sleighTeam.addEventListener('animationend', () => sleighFlight.remove(), { once: true });
+} else {
+  document.getElementById('sleigh-flight').remove();
 }

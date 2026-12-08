@@ -41,6 +41,20 @@ dialog h2{font-size:2rem;margin:8px 0 16px}
 .modal-signoff{margin:24px 0 0;color:#9b7950;font-family:'Playfair Display',serif;font-style:italic}
 .snowflake{position:fixed;top:-12px;z-index:2;pointer-events:none;color:#fff;opacity:.8;text-shadow:0 0 8px #fff;animation:fall linear forwards}
 @keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg);opacity:.15}}
+.sleigh-flight{position:fixed;inset:0;z-index:5;overflow:hidden;pointer-events:none;visibility:hidden}
+.sleigh-flight.is-flying{visibility:visible}
+.sleigh-team{position:absolute;top:42%;left:0;width:min(760px,88vw);filter:drop-shadow(0 12px 20px #0009);will-change:transform,opacity}
+.sleigh-team::before{content:"";position:absolute;left:4%;top:56%;width:min(42vw,520px);height:8px;transform:translate(-100%,-50%);border-radius:50%;background:linear-gradient(90deg,transparent,#d8c28d66,#f1d9a655);filter:blur(5px)}
+.sleigh-art{display:block;width:100%;height:auto;overflow:visible}
+.sleigh-flight.is-flying .sleigh-team{animation:sleigh-flight 4.8s cubic-bezier(.45,0,.62,1) forwards}
+@keyframes sleigh-flight{
+  0%{opacity:0;transform:translate3d(-130%,38vh,0) rotate(-14deg) scale(.45)}
+  8%{opacity:1}
+  38%{transform:translate3d(22vw,5vh,0) rotate(-3deg) scale(1.08)}
+  50%{transform:translate3d(38vw,2vh,0) rotate(4deg) scale(.95)}
+  66%{transform:translate3d(70vw,-6vh,0) rotate(-5deg) scale(1.14)}
+  100%{opacity:0;transform:translate3d(150vw,-34vh,0) rotate(11deg) scale(.66)}
+}
 @media(max-width:760px){
   body{
     background:
