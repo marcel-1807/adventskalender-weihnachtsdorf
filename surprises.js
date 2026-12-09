@@ -39,7 +39,7 @@ const surprises = [
   },
   // Tag 10
   {
-    message: "Vor meinem Urlaub hatten wir noch ein Gespräch, das mir unglaublich gutgetan hat. Es hat mir so viel Sicherheit gegeben und mich wirklich beruhigt. Ich finde es wunderschön, dass wir miteinander über unsere Gefühle sprechen können und uns gegenseitig zeigen, was in uns vorgeht. Genau das möchte ich mit dir immer beibehalten. Ich liebe es, dass wir nicht nur schöne Momente teilen, sondern auch ehrlich miteinander sein können."
+    message: "Wir hatten direkt auch wieder eine zweite Übernachtung am nächsten Tag ausgemacht :) \nIch habe meine Maus in Stuttgart abgeholt, was mich sehr gefreut hat, weil ich dich dann schneller wieder sehen konnte! \nIch fand es wunderschön zwei Nächte am Stück mit dir zu verbringen. Am nächsten Tag waren wir zusammen einkaufen und du hast uns Karottengemüse gemacht. Auch hier aber ich wieder gemerkt, wie gerne ich mir die zusammen alltägliche Aufgaben erledige und wie sehr es mich erfüllt. \n\nIch liebe dich einfach nur Schatz, das waren zwei wunderschöne Tage❤️"
   },
   // Tag 11
   {
