@@ -43,7 +43,7 @@ const surprises = [
   },
   // Tag 11
   {
-    message: "Und dann haben wir im Urlaub gemeinsam über einen Einbruch gelacht. Was für eine Geschichte! Aber viel wichtiger war für mich eine andere Erkenntnis: Schon damals warst du so sehr in meinem Leben verankert, dass ich dich selbst im Urlaub ständig bei mir hatte – zumindest in meinen Gedanken. Da habe ich wahrscheinlich schon gemerkt, wie unglaublich wichtig du mir geworden bist. Heute fehlst du mir sogar, wenn wir nur kurze Zeit voneinander getrennt sind. Ich liebe dich einfach so sehr."
+    message: "Hallo meine süße Maus, \njetzt muss ich dir erst nochmal sagen wie wunderschön du bist!!! Du hast gestern - wie immer - mal wieder soooo unfassbar gut ausgesehen, einfach nur wow wow wow. :) \n\nBevor ich in den Urlaub bin hatten wir beide uns nochmal getroffen und wir haben einen Spaziergang gemacht. Es hat mir unfassbar gut getan dich vor dem Urlaub nochmal zu sehen. Ich war sehr froh, dass wir gemeinsam dieses Gespräch geführt haben und die Stimmung in den Tagen davor geklärt haben. \nAb diesem Zeitpunkt hatte sich nochmal etwas verändert in unserem Kennenlernen. Irgendwie hat es sich noch verbundener angefühlt, als es ohne hin schon war. \n\nIn den Tagen vor unserem Treffen und auch an diesem Tag habe ich gemerkt, wie wichtig du mir schon geworden bist und wir sehr ich dieses Gefühl liebe, immer von dir umgeben zu sein! \n\n Ich liebe dich mein Schatz und bin sehr froh, dass wir auch schon bevor wir überhaupt eine Beziehung hatten, solche Gespräche führen konnten :)"
   },
   // Tag 12
   {
