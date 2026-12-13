@@ -75,7 +75,7 @@ const surprises = [
   },
   // Tag 19
   {
-    message: ""
+    message: "Hallo meine Mausi, \nschon eine Woche später bin ich zu dir gefahren und habe dir beim Umziehen geholfen. Mit einem komplett vollgepackten Auto bin ich nach Köln gefahren und war happy das ich dir helfen konnte. Anschließend habe ich eine komplette Woche bei dir in Köln verbracht :) \nIn dieser Woche haben wir beide zum ersten mal so richtig zusammengewohnt und haben uns da noch einmal besser kennengelernt und was der andere für Freiräume oder auch Aufmerksamkeiten braucht. Leider hat es uns beide in der Woche erwischt und wir wurden beide krank. Dann haben wir uns beide super gepflegt und uns wieder aufgerappelt. Auf jeden Fall hat mir diese Woche noch einmal mehr gezeigt, wie sehr ich dich liebe und das ich mich schon unfassbar darauf freue mit dir zusammen zu wohnen, um jeden Tag an deiner Seite aufzuwachen und einzuschlafen. \nEin weiteres highlight in der Woche war das gemeinsame Feiern am 11.11., das hat wirklich unfassbar viel Spaß gemacht. Es war wirklich eine tolle Woche und es war schön das ich dir so viel helfen durfte :) \n\nIch liebe dich mein Schatzibär❤️"
   },
   // Tag 20
   {
