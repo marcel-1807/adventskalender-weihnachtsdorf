@@ -63,7 +63,7 @@ const surprises = [
   },
   // Tag 16
   {
-    message: ""
+    message: "Nachdem wir zwei nun ein wirklich tolles und perfektes Paar sind, stand direkt das erste Große Event an. Die Hochzeit von Timo & Alexa. \n\nIch war überglücklich, dass ich dich sowohl am Standesamt als auch an der kirchlichen Hochzeit an meiner Seite haben durfte. Das hat mir wirklich sehr viel Selbstvertrauen gegeben. Dazu hast du mir auch sehr den Rücken gestärkt an beiden Tagen, was mir wirklich sehr viel bedeutet hat❤️. \nUnd beide Tage waren wirklich wunderschön. Es hat mich unfassbar gefreut und stolz gemacht, dass erste mal mit dir gemeinsam als Paar auftreten. Du hast an beiden Tagen bei allen Leuten so einen guten Eindruck hinterlassen und hast sehr viel Lob bekommen, was mich umso mehr gefreut :) \nDu hast auch an beiden Tagen mal wieder soooo unfassbar gut ausgesehen, das ist wirklich einfach nur bewundernswert und ich freue mich einfach jedes mal nur darüber, das du wunderschöne Maus meine Freundin bist. Du hast mal wieder soooo gut ausgesehen, dass ich an beiden Tagen nicht mal ansatzweise meine Finger von dir weglassen konnte (und ich bin mir sehr sicher das es immer genauso sein wird und ich verspreche dir das ich meine Finger auch nicht von dir weglassen werde 🤭). \n\nIch bin wirklich sehr dankbar dich an meiner Seite zu haben und war an den beiden Tagen auch sehr froh über deine Hilfe. Du hast wirklich einen großen Anteil dabeigehabt, dass die beiden Tage so reibungslos verlaufen sind und das ist für mich wirklich nicht selbstverständlich. \nEinfach vielen Dank für alles, was du für mich machst, mein Schatz ❤️!!!! Ich liebe dich Mausi❤️"
   },
   // Tag 17
   {
