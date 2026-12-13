@@ -67,7 +67,7 @@ const surprises = [
   },
   // Tag 17
   {
-    message: ""
+    message: "Nach dieser wirklich wunderschönen Hochzeit und der gemeinsamen Zeit haben wir die Zeit noch gut genutzt, bevor du für dein Praktikum nach Köln musstest :) \nWir sind gemeinsam shoppen gewesen, haben zusammen mit deinen Freunden Halloween gefeiert, waren auf der Kürbisausstellung in Ludwigsburg und haben anschließend gemeinsam gekocht und wir sind gemeinsam zu deinem Spiel nach Karlsruhe gefahren und ich konnte dich noch einmal supporten. Wir haben auch sehr sehr oft gemeinsam übernachtet, was ich wirklich unfassbar schön fand. \nIch habe jeder Unternehmung mit dir sehr genossen und habe mich direkt daran gewöhnt, deine Liebe und deine Unterstützung immer an meiner Seite zu haben. Das war wirklich eine sehr schöne Zeit und ich habe alles, wirklich alles daran geliebt. \n\Vielen Dank für alles mein Schatz, ich hoffe du hast einen tollen Tag :)❤️"
   },
   // Tag 18
   {
