@@ -79,7 +79,7 @@ const surprises = [
   },
   // Tag 20
   {
-    message: "Nach dieser ganzen aufregenden Zeit durfte ich endlich wieder etwas erleben, worauf ich mich so sehr gefreut hatte: deinen Geburtstag gemeinsam mit dir feiern. Ich weiß noch, wie sehr wir uns beide auf dieses Wochenende gefreut haben. Für mich gibt es kaum etwas Schöneres, als dich glücklich zu sehen. Und ich wollte dir einfach zeigen, wie unglaublich besonders du für mich bist. Dieses Geburtstagswochenende war einfach perfekt. Deine strahlenden Augen, sowohl bei den Geschenken als auch bei unseren gemeinsamen Aktivitäten, haben mich wirklich zum glücklichsten Menschen gemacht. Ich habe dich die ganze Zeit angeschaut und mich einfach gefreut, dich so glücklich zu sehen. Genau solche Momente sind es, die mir zeigen, dass ich mit dir die richtige Person an meiner Seite habe. Ich liebe dich so unfassbar und würde dieses Wochenende jederzeit wiederholen."
+    message: "Hallo mein tollstes und wunderschönstes Bärchen, \n\nund dann kam ein Wochenende, auf das ich mich schon sehr lange gefreut habe. Wir haben deinen Geburtstag zusammen in Köln gefeiert. Das du dich auch so darauf gefreut hast, hat mich umso glücklicher gemacht :) \nDas Wochenende war dann wirklich einfach nur perfekt! Es hat mich so unfassbar glücklich gemacht, dich das ganze Wochenende so lachen und glücklich zu sehen ❤️. Es war mir wichtig dir an deinem Geburtstag einen tollen Tag zu schenken! \n\nAuch hat mir das Wochenende mal wieder gezeigt, dass ich mit dir den absolut perfekten Menschen für das Leben an meiner Seite habe! Ich liebe dich mein Schatz! ❤️"
   },
   // Tag 21
   {
