@@ -87,11 +87,11 @@ const surprises = [
   },
   // Tag 22
   {
-    message: ""
+    message: "Hallo Mausi, \nich freue mich schon sehr dich in zwei Tagen zu sehen :) Es ist nämlich wirklich nicht leicht, dich immer nah bei mir zu haben. Ich vermisse die kleinen Aufmerksamkeiten, Aktivitäten und deine Nähe. Aber trotzdem merke ich jeden Tag das für mich da bist und das ich nie alleine bin. Du gibst mir wirklich sehr viel und dafür bin ich auch sehr dankbar ❤️! \n\nIch bin wahnsinnig stolz auf den Weg, den du gerade in Köln gehst, auch wenn ich weiß, dass nicht jeder Tag einfach ist. Ich glaube an dich und möchte immer der Mensch sein, auf den du dich verlassen kannst."
   },
   // Tag 23
   {
-    message: "Wenn ich an unser gemeinsames Zusammenleben denke, wird mir wirklich warm ums Herz. Diese Zeit mit dir war einfach wunderschön. Die alltäglichen Dinge, das gemeinsame Aufstehen, Essen, Lachen und einfach zusammen sein. Ehrlicherweise möchte und kann ich mir mein Leben gar nicht mehr anders vorstellen. Ich freue mich unglaublich auf alles, was noch vor uns liegt, und auf den Tag, an dem wir wieder viel mehr von diesem Alltag miteinander teilen können. Denn genau das wünsche ich mir: ein Leben mit dir."
+    message: ""
   },
   // Tag 24
   {
