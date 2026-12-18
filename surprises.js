@@ -91,7 +91,7 @@ const surprises = [
   },
   // Tag 23
   {
-    message: ""
+    message: "Hallo mein Schatz, \n\njedes mal wenn ich an unsere gemeinsame Zukunft denke, bin ich einfach nur happy. Ich bin mir sehr sicher, dass wir eine wirklich tolle und auch ereignisreiche Zukunft haben werden. Ich freue mich auf alle Unternehmungen aber natürlich auch auf unsere gegenseitige Unterstützung. Ich freue mich schon auf den Tag, an dem wir wieder mehr unseren Alltag miteinander teilen können ❤️. Ich möchte mir gar kein Leben mehr ohne dich vorstellen! Ich hätte mir nämlich nie mehr wünschen können, wie ich jetzt mit dir bekommen habe ❤️.\n\nIch liebe dich mein Schatz ❤️"
   },
   // Tag 24
   {
