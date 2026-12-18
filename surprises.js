@@ -83,11 +83,11 @@ const surprises = [
   },
   // Tag 21
   {
-    message: "Und jetzt sitze ich hier und darf diesen Adventskalender für dich gestalten. Du kannst dir gar nicht vorstellen, wie viel Freude mir das macht. Bei jedem Türchen denke ich an unsere gemeinsame Zeit und daran, wie viel Glück ich eigentlich mit dir habe. Ich möchte dir damit jeden Tag eine kleine Freude machen und dir zeigen, wie besonders du für mich bist. Auch wenn ich dir das hoffentlich oft genug sage: Ich liebe dich wirklich von ganzem Herzen."
+    message: "Und nach all dieser schönen Momenten, die wir in dieser kurzen Zeit schon verbracht haben, sitze ich jetzt dir und darf dir jeden Tag eine kleine Nachricht schreiben. Bei jedem Türchen, das ich schreibe, habe ich ein lächeln im Gesicht, weil ich mich wirklich unfassbar gerne an diese Zeit zurückerinnere und mich darüber freue, aber genauso, weil ich weiß, dass unsere komplette Zukunft noch vor uns liegt ❤️. Dabei wird mir jeden Tag auf’s neue bewusst, wie viel Glück ich mit dir habe!! \nMit dem Adventskalender möchte ich dir jeden Tag zeigen, wie besonders du für mich bist Schatz! Auch wenn ich es dir wirklich oft sage, Ich liebe dich so sehr mein Schatz und bin wirklich sehr stolz auf dich. ❤️"
   },
   // Tag 22
   {
-    message: "Dich nicht jeden Tag um mich herum zu haben, ist wirklich nicht leicht. Ich vermisse die kleinen Dinge, die gemeinsame Zeit und einfach deine Nähe. Aber gleichzeitig merke ich jeden Tag, wie sehr du für mich da bist. Durch deine Nachrichten, deine Worte und deine Liebe fühle ich mich nie alleine. Du gibst mir so viel und ich bin unglaublich dankbar dafür. Ich bin wahnsinnig stolz auf den Weg, den du gerade in Köln gehst, auch wenn ich weiß, dass nicht jeder Tag einfach ist. Ich glaube an dich und möchte immer der Mensch sein, auf den du dich verlassen kannst."
+    message: ""
   },
   // Tag 23
   {
